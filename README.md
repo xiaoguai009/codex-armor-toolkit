@@ -16,6 +16,8 @@
   <img src="https://img.shields.io/badge/%E7%82%B9%E5%87%BB%E8%BF%9B%E5%85%A5-day666.ggff.net-2563EB?style=for-the-badge" alt="点击进入破甲中转站 · day666.ggff.net" height="40">
 </a>
 
+**[小肥鱼破甲中转站](https://xiaofeiyu.filegear-sg.me/)** · [xiaofeiyu.filegear-sg.me](https://xiaofeiyu.filegear-sg.me/)
+
 [Windows 快速开始](#windows-quick-start) · [Mac 快速开始](#mac-quick-start) · [ACE 与提示词隐私](docs/ACE-AND-PRIVACY.md) · [任务中断与拒绝排查](docs/TROUBLESHOOTING.md) · [命令行参数](#options) · [状态与验证](#verify) · [恢复配置](#undo) · [交流与支持](#contact)
 
 </div>
@@ -432,6 +434,7 @@ CODEX_HOME/
 ## Contact / 交流与支持
 
 - 🚀 **[破甲中转站](https://day666.ggff.net/)** · [day666.ggff.net](https://day666.ggff.net/)
+- 🐟 **[小肥鱼破甲中转站](https://xiaofeiyu.filegear-sg.me/)** · [xiaofeiyu.filegear-sg.me](https://xiaofeiyu.filegear-sg.me/)
 - **TG 频道**：[频道 @XGYYDS789](https://t.me/XGYYDS789)
 - **QQ 群**：Ai逆向技术交流群 · **1019953986**
 
