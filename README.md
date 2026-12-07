@@ -433,7 +433,7 @@ CODEX_HOME/
 ## Contact / 交流与支持
 
 - 🚀 **[破甲中转站](https://xiaofeiyu.filegear-sg.me/)** · [xiaofeiyu.filegear-sg.me](https://xiaofeiyu.filegear-sg.me/)
-- **TG 频道**：[频道 @XGYYDS789](https://t.me/XGYYDS789)
+- **TG 频道**：[频道 @xiaofeiyu777](https://t.me/xiaofeiyu777)
 - **QQ 群**：Ai逆向技术交流群 · **1019953986**
 
 点击下方图片可查看完整原图。
