@@ -84,7 +84,7 @@ python -B macos/build_package.py --check
 2. 根目录 EXE 与 Windows ZIP 内 EXE 字节一致；Mac ZIP 保持独立、无 CMD/EXE，.command / .sh 保持 Unix 0755。
 3. 新模板与暴露检查在隔离配置下可运行，输出不包含提示词或代理凭据；安装、重复安装、引用修复和恢复仍通过。
 4. 首页明确 ACE 为待资料提示词，不写“已实现绕过”或“无法提取”；Mac 实机和模型端效果仍标为未验证。
-5. TG 为 [@xiaofeiyu777](https://t.me/xiaofeiyu777)，QQ 群 **1019953986**，底部两张原图保留。
+5. TG 为 [@XGYYDS789](https://t.me/XGYYDS789)，QQ 群 **1019953986**，底部两张原图保留。
 6. 精确确认口令仍为两行，第二行中间恰好 4 个 ASCII 空格：
 
 ```text
